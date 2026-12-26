@@ -125,7 +125,7 @@ docs/         API, evaluation, and the original coursework
 
 Provenance started as a project in a CodePath course and has since been restructured and extended as a personal project.
 The course supplied the first signal, the sentence and word splitters, a service skeleton with its audit log, and the attack texts. The style
-measures, the disagreement rule, the labels, the appeals, the tests, the evaluation and the browser version are mine.
+measures, the disagreement rule, the labels, the appeals, the tests, the evaluation and the browser version were added in this project.
 [NOTICE.md](NOTICE.md) lists which parts are which.
 
 My own work is under the [MIT License](LICENSE). The course's parts have no license, so please ask CodePath before reusing those.
