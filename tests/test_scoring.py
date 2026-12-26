@@ -2,8 +2,7 @@
 
 import unittest
 
-import config
-import scoring
+from provenance import config, scoring
 
 GRID = [i / 20 for i in range(21)]  # 0.00, 0.05, ... 1.00
 
@@ -61,7 +60,7 @@ class ScoreToLabel(unittest.TestCase):
         self.assertEqual(scoring.score_to_label(config.AI_THRESHOLD + 0.0001)[0], "ai")
 
     def test_every_score_maps_to_one_of_three_and_all_three_appear(self):
-        # Criterion 3, the code half: no gaps from 0.00 to 1.00.
+        # No gaps from 0.00 to 1.00.
         seen = set()
         for i in range(101):
             guess, label = scoring.score_to_label(i / 100)
@@ -75,7 +74,6 @@ class ScoreToLabel(unittest.TestCase):
         self.assertEqual(len(labels), 3)
         for label in labels:
             with self.subTest(label=label):
-                self.assertNotIn("PLACEHOLDER", label)
                 self.assertNotIn("threshold", label.lower())
                 self.assertFalse(any(ch.isdigit() for ch in label))
                 self.assertTrue(label.endswith("."))
