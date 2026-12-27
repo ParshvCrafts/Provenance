@@ -1,6 +1,7 @@
 ---
 license: mit
 base_model: openai-community/gpt2
+base_model_relation: quantized
 language: en
 tags: [gpt2, perplexity, quantized, browser]
 ---
