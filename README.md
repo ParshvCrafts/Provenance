@@ -118,7 +118,7 @@ provenance/   the detector: model.py and style.py (signals), scoring.py (rule an
 evals/        fixed texts, 24 attacks, the public-data runs and their results
 browser/      packs GPT-2 for the browser and compares it with the original
 tests/        python -m unittest discover -t . -s tests
-docs/         API, evaluation, and the original coursework
+docs/         API and evaluation
 ```
 
 ## Origin and license
